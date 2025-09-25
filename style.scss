@@ -1,0 +1,763 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+header {
+  width: 100%;
+  height: 100vh;
+  background-color: yellow;
+  background-image: url("../images/header_img1.png");
+  background-size: cover;
+}
+
+
+#div1_img1{
+    width: 10vh;
+    height: 10vh;
+    margin-left: 100vh;
+    margin-top: 8vh;
+}
+
+#div1_i1{
+    margin-left: -95vh;
+    margin-top: 60px;
+    position: absolute;
+    color: white;
+    font-size: 4vh;
+}
+
+#div1_a1{
+    margin-left: -89vh;
+    font-size: 3.5vh;
+    margin-top: 9.5vh;
+    position: absolute;
+    text-decoration: none;
+    color: white;
+}
+
+#div1_i2{
+    color: white;
+    font-size: 3.5vh;
+    margin-top: 12vh;
+    position: absolute;
+    margin-left: 45vh;
+}
+
+#div1_i3{
+    color: white;
+    font-size: 3.5vh;
+    margin-top: 12vh;
+    position: absolute;
+    margin-left: 50vh;
+}
+
+
+#div1_i4{
+    color: white;
+    font-size: 3.5vh;
+    margin-top: 12vh;
+    position: absolute;
+    margin-left: 56vh;
+}
+
+#div1_a2{
+    text-decoration: none;
+    color: white;
+    margin-left: 62vh;
+    margin-top: 13vh;
+    position: absolute;
+}
+#div2_img{
+    position: absolute;
+    margin-top: -30vh;
+    margin-left: 135vh;
+    cursor: pointer;
+}
+
+.header_div2{
+    width: 90vh;
+    height: 70vh;
+    margin-left: 15vh;
+    margin-top: 10vh;
+}
+
+
+#div2_a1{
+    text-decoration: none;
+    font-size: 4.5vh;
+    color: white;
+}
+
+#div2_h1{
+    font-size: 8vh;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 90vh;
+    color: white;
+}
+
+.div2_a_lar{
+    width: 100vh;
+    height: 20vh;
+    margin-top: 5vh;
+    display: flex;
+    gap: 40px;
+}
+
+.div2_a_lar > a{
+    text-decoration: none;
+    color: white;
+    font-size: 3.5vh;
+    display: flex;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    gap: 20vh;
+ 
+}
+
+#a1{
+    margin-left: 4vh;
+}
+
+#div2_h2{
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 2vh;
+    margin-top: 5vh;
+    position: absolute;
+}
+
+#div2_h3{
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 2vh;
+    margin-top: 5vh;
+    margin-left: 26.5vh;
+    position: absolute;
+}
+
+#div2_h4{
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 2vh;
+    margin-top: 5vh;
+    margin-left: 49vh;
+    position: absolute;
+}
+
+#div2_a5{
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 2vh;
+    margin-top: 5vh;
+    margin-left: 70vh;
+    position: absolute;
+}
+
+#div2_inp1{
+    width: 26vh;
+    height: 5vh;
+    background-color: #F2F2F2;
+    color: black;
+    border: 1px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: -6vh;
+    position: absolute;
+}
+
+#div2_inp2{
+    width: 28vh;
+    height: 5vh;
+    background-color: #F2F2F2;
+    color: black;
+    border: 1px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: -6vh;
+    margin-left: 28vh;
+    position: absolute;
+}
+#div2_inp3{
+    width: 28vh;
+    height: 5vh;
+    background-color: #F2F2F2;
+    color: black;
+    border: 1px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: -6vh;
+    margin-left: 58vh;
+    position: absolute;
+}
+
+#div2_inp4{
+    width: 22vh;
+    height: 5vh;
+    background-color: #F2F2F2;
+    color: black;
+    border: 1px;
+    border-radius: 5px;
+    cursor: pointer;
+    position: absolute;
+}
+
+#div2_inp5{
+    width: 28vh;
+    height: 5vh;
+    background-color: #F2F2F2;
+    color: black;
+    border: 1px;
+    border-radius: 5px;
+    cursor: pointer;
+    position: absolute;
+    margin-left: 24vh;
+}
+
+#div2_inp6{
+    width: 25vh;
+    height: 5vh;
+    background-color: #F2F2F2;
+    color: black;
+    border: 1px;
+    border-radius: 5px;
+    cursor: pointer;
+    position: absolute;
+    margin-left: 54vh;
+}
+
+#div2_inp7{
+    background-color: blue;
+    position: absolute;
+    width: 30vh;
+    height: 8vh;
+    margin-top: 10vh;
+    border: 0px;
+    border-radius: 25px;
+    color: white;
+    gap: 20px;
+}
+
+#div2_a2{
+    position: absolute;
+    text-decoration: none;
+    font-size: 3vh;
+    color: white;
+    margin-top: 12vh;
+    margin-left: 38vh;
+}
+
+main{
+    width: 100%;
+    height: 600vh;
+}
+
+#div1_h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 10vh;
+    position: absolute;
+    margin-left: 16vh;
+    color: #35465E;
+}
+
+.main_div2{
+    width: 85%;
+    height: 90vh;
+    margin-top: 20vh;
+    margin-left: 16vh; 
+    position: absolute;
+}
+
+#div2_img1{
+    width: 58vh;
+    height: 45vh;
+    border-radius: 5px;
+    margin-top: 5vh;
+}
+
+#div2_img2{
+    width: 58vh;
+    height: 45vh;
+    border-radius: 5px;
+    margin-top: 55vh;
+    margin-left: -58vh;
+    position: absolute;
+}
+
+#div2_img3{
+    width: 116vh;
+    height: 95vh;
+    border-radius: 5px;
+    margin-left: 5vh;
+    margin-top: 5vh;
+    position: absolute;
+}
+
+#div2_img4{
+    margin-top: 108vh;
+    margin-left: 20vh;
+    cursor: pointer;
+    position: absolute;
+}
+
+#div2_a6{
+    position: absolute;
+    margin-top: 108.5vh;
+    text-decoration: none;
+    font-size: 3vh;
+    margin-left: 27vh;
+    color: #35465E;
+}
+
+.main_div3{
+    width: 140vh;
+    height: 60vh;
+    background-color: #F2F2F2;
+    margin-top: 240vh;
+    margin-left: 30vh;
+    position: absolute; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+#div3_prs{
+    margin-left: 81.5vh;
+    margin-top: 2.6vh;
+}
+
+#div3_text{
+    margin-left: 110vh;
+    margin-top: -14vh;
+    position: absolute;
+}
+
+
+#div3_book{
+    margin-left: 50vh;
+    margin-top: -35vh;
+    position: absolute;
+}
+
+#div3_a1{
+    text-decoration: none;
+    font-size: 6vh;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #35465E;
+    margin-top: -52vh;
+    margin-left: 6vh;
+    position: absolute;
+}
+
+#div3_h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 3vh;
+    width: 65vh;
+    position: absolute;
+    margin-top: -43vh;
+    margin-left: 6vh;
+    color: #35465E;
+}
+
+#div3_inp1{
+    width: 40vh;
+    height: 8vh;
+    background-color: #2489FF;
+    color: white;
+    border: 0px;
+    border-radius: 5px;
+    margin-top: -25vh;
+    margin-left: 6vh;
+    position: absolute;
+    cursor: pointer;
+}
+
+#div3_img7{
+    width: 100%;
+    height: 90vh;
+    margin-top: 315vh;
+
+}
+
+.main_div4{
+    width: 80vh;
+    height: 60vh;
+    margin-top: -25vh;
+    margin-left: 22vh;
+    position: absolute;
+    border-radius: 10px;
+    color: rgb(197, 182, 182);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+
+}
+
+#div4_a1{
+    font-size: 4vh;
+    text-decoration: none;
+    font-weight: bold;
+    color: #35465E;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 5vh;
+    margin-left: 5vh;
+    position: absolute;
+}
+
+#div4_h6{
+    font-size: 2vh;
+    color: #35465E;
+    margin-top: 12vh;
+    margin-left: 5vh;
+}
+
+.main_div5{
+    width: 100%;
+    height: 300vh;
+    margin-top: 50vh;
+}
+
+#div5_img1{
+    width: 180vh;
+    height: 80vh;
+    margin-left: 15vh;
+    border-radius: 10px;
+}
+
+#div5_a1{
+    text-decoration: none;
+    font-size: 5vh;
+    font-weight: bold;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #35465E;
+    margin-top: 90vh;
+    margin-left: -180vh;
+    position: absolute;
+}
+
+#div5_h6{
+    margin-top: 18vh;
+    font-size: 2.5vh;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #35465E;
+    margin-left: 15vh;
+}
+
+#div5_h7{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #35465E;
+    font-size: 2.6vh;
+    width: 79vh;
+    margin-left: 15vh;
+    margin-top: 5vh;
+}
+
+#div5_inp1{
+    width: 35vh;
+    height: 8vh;
+    background-color: #2489FF;
+    border: 0px;
+    border-radius: 5px;
+    color: white;
+    margin-left: 15vh;
+    margin-top: 5vh;
+    cursor: pointer;
+}
+
+#div5_img2{
+    margin-left: -30vh;
+    margin-top: 7.3vh;
+    cursor: pointer;
+    position: absolute;
+}
+
+.main_div6{
+    width: 85%;
+    height: 70vh;
+    background-color: white;
+    margin-top: -140vh;
+    margin-left: 15vh;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.div6{
+    width: 70vh;
+    height: 55vh;
+}
+
+.div7{
+    width: 70vh;
+    height: 50vh;
+    background-color: #dbdada;
+    border-radius: 10px;
+}
+
+#div6_a1{
+    text-decoration: none;
+    font-size: 7vh;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #35465E;
+    width: 50vh;
+    font-weight: bold;
+}
+
+.inp{
+    width: 80vh;
+    height: 8vh;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 2vh;
+}
+
+#inp1{
+    width: 26vh;
+    border: 0px;
+    border-radius: 5px;
+    height: 6vh;
+    color: #35465E;
+    font-size: 2vh;
+}
+
+#inp1:hover{
+    background-color: blue;
+    color: white;
+}
+
+#inp2:hover{
+    background-color: blue;
+    color: white;
+}
+#inp3:hover{
+    background-color: blue;
+    color: white;
+}
+
+#inp2{
+    width: 24vh;
+    border: 0px;
+    border-radius: 5px;
+    height: 6vh;
+    color: #35465E;
+    font-size: 2vh;
+}
+
+#inp3{
+    width: 26vh;
+    border: 0px;
+    border-radius: 5px;
+    height: 6vh;
+    color: #35465E;
+    font-size: 2vh;
+}
+
+#inp_a1{
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #35465E;
+    font-size: 3.5vh;
+    margin-top: 15vh;
+    position: absolute;
+}
+
+#inp_h6{
+    position: absolute;
+    margin-top: 20vh;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 3vh;
+    width: 60vh;
+    margin-top: 35vh;
+    color: #35465E;
+    font-weight: 400;
+}
+
+#div6_a2{
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 4vh;
+    width: 55vh;
+    position: absolute;
+    text-align: center;
+    color: #35465E;
+    font-weight: bold;
+    margin-left: 8vh;
+    margin-top: 8vh;
+}
+
+#div6_inp1{
+    border: 0px;
+    width: 52vh;
+    height: 10vh;
+    margin-top: 22vh;
+    margin-left: 9vh;
+    border-radius: 5px;
+    font-size: 3vh;
+}
+
+#div6_inp2{
+    border: 0px;
+    border-radius: 5px;
+    width: 52vh;
+    height: 10vh;
+    background-color: #2489FF;
+    margin-left: 9vh;
+    margin-top: 3vh;
+}
+
+#div6_inp2:hover{
+    background-color: rgb(0, 255, 21);
+    color: white;
+}
+
+.div8{
+    width: 40%;
+    height:30vh;
+    margin-top: 130vh;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+}
+
+#div8_a1{
+    text-decoration: none;
+    font-size: 5vh;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #35465E;
+    font-weight: bold;
+}
+
+#div8_a2{
+    text-decoration: none;
+    font-size: 3.2vh;
+    position: absolute;
+    margin-top: 8vh;
+    color: #35465E;
+}
+
+#div7_img1{
+    width: 100%;
+    height: 70vh;
+    margin-top: 0vh;
+}
+
+
+#img1{
+    width: 80vh;
+    height: 40vh;
+    position: absolute;
+    margin-left: -80vh ;
+    margin-top: 45vh;
+}
+
+#img2{
+    width: 80vh;
+    height: 40vh;
+    position: absolute;
+    margin-left: -130vh ;
+    margin-top: 45vh;
+}
+#img3{
+    width: 80vh;
+    height: 40vh;
+    position: absolute;
+    margin-left: -100vh ;
+    margin-top: 45vh;
+}
+#img4{
+    width: 80vh;
+    height: 40vh;
+    position: absolute;
+    margin-left: -180vh ;
+    margin-top: 45vh;
+}
+
+#img5{
+    width: 80vh;
+    height: 40vh;
+    margin-left: -210vh;
+    position: absolute;
+    margin-top: 45vh;
+}
+
+#img6{
+    width: 50vh;
+    height: 40vh;
+    margin-left: -50vh;
+    position: absolute;
+    margin-top: 45vh;
+}
+
+
+.main_div8{
+    width: 100%;
+    height: 50vh;
+    background-color: #2489FF;
+    margin-top: -1vh;
+}
+
+#div8_img1{
+    width: 60vh;
+    height: 38vh;
+    margin-top: 12vh;
+    margin-left: 153vh;
+}
+
+#div8_logo1{
+    width: 10vh;
+    height: 10vh;
+    margin-top: -25vh;
+    position: absolute;
+    margin-left: 37vh;
+}
+
+#div8_i1{
+    font-size: 4vh;
+    margin-top: -25vh;
+    margin-left: 110vh;
+    color: white;
+    position: absolute;
+}
+
+#div8_i2{
+    font-size: 4vh;
+    margin-top: -25vh;
+    margin-left: 117vh;
+    color: white;
+    position: absolute;
+}
+
+#div8_i3{
+    font-size: 4vh;
+    margin-top: -25vh;
+    margin-left: 124vh;
+    color: white;
+    position: absolute;
+}
+
+#div8_a3{
+    color: white;
+    font-size: 3.5vh;
+    margin-top: -25vh;
+    margin-left: 80vh;
+    text-decoration: none;
+    position: absolute;
+}
+
+#div8_h6{
+    font-size: 1.8vh;
+    color: white;
+    width: 48vh;
+    margin-left: 82vh;
+    margin-top: -19vh;
+    position: absolute;
+}
+
+#div8_a4{
+    width: 20vh;
+    color: white;
+    margin-top: -25vh;
+    margin-left: 50vh;
+    font-size: 3vh;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    position: absolute;
+    text-decoration: none;
+}
